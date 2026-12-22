@@ -1,0 +1,14 @@
+name: Mejora / Feature request
+description: Una idea o algo que echas en falta / An idea or something you miss
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué problema resuelve / What problem it solves
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Qué propones / What you suggest

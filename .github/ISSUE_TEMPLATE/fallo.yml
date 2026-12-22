@@ -1,0 +1,34 @@
+name: Fallo / Bug report
+description: Algo no funciona como debería / Something is not working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Puedes escribir en español o en inglés. Quita contraseñas, direcciones IP y otros datos privados antes de enviarlo.
+        You can write in Spanish or English. Remove passwords, IP addresses and other private data first.
+  - type: textarea
+    id: que-pasa
+    attributes:
+      label: Qué pasa y qué esperabas / What happens and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Cómo repetirlo / Steps to reproduce
+      placeholder: El comando exacto o los pasos / The exact command or steps
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión y sistema / Version and system
+      placeholder: "0.3.0, Debian 13, Python 3.13"
+    validations:
+      required: true
+  - type: textarea
+    id: salida
+    attributes:
+      label: Salida o registro / Output or log
+      render: text
